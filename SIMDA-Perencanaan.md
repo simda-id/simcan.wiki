@@ -1,3 +1,4 @@
-Di sini Anda akan memperoleh informasi lanjutan mengenai aplikasi SIMDA Perencanaan - terutama untuk modul tahunan berbasis web.
+Aplikasi SIMDA Perencanaan merupakan bagian dari integrated financial management system yang dikembangkan oleh [BPKP](http://www.bpkp.go.id), yang dapat mengintegrasikan antara proses perencanaan dengan proses penganggaran.
 
-Mohon bersabar karena wiki ini masih dalam proses.
+Aplikasi diperuntukkan bagi Pemerintah Daerah dan dapat diperoleh tanpa biaya. Untuk mendapatkan aplikasi dapat menghubungi Perwakilan BPKP setempat.
+
