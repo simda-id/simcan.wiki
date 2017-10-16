@@ -1,4 +1,5 @@
 1. [[Home]]
 2. [[Ruang Lingkup]]
 3. [[Technical Requirements]]
-4. [[Instalasi]]
+4. [[Pedoman Instalasi]]
+5. [[Tahapan Implementasi]]
