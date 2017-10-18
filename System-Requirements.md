@@ -1,5 +1,7 @@
 ## System Requirements
 
+Untuk dapat menjalankan aplikasi SIMDA Perencanaan, kondisi-kondisi di bawah ini harus terpenuhi.
+
 1. Susunan OPD dalam Aplikasi SIMDA Perencanaan harus sama dengan susunan OPD dalam Aplikasi SIMDA Keuangan
 2. Program dan Kegiatan untuk OPD (dalam Renstra dan Renja) harus sama dengan Program dan Kegiatan yang ada di Aplikasi SIMDA Keuangan
 3. Rekening Belanja dan Pendapatan untuk penentuan belanja dalam Aplikasi SIMDA Perencanaan harus sama dengan Aplikasi SIMDA Keuangan (Rekening Penganggaran)

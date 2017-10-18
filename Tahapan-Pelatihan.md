@@ -1,4 +1,4 @@
-## Tahapan Implementasi
+## Tahapan Pelatihan
 
 Aplikasi SIMDA Perencanaan dibangun dengan pendekatan fungsi. Agar dapat diimplementasikan secara optimal, para operator perlu dibekali pengenalan yang memadai terhadap aplikasi. Berikut tahapan pelatihan yang disarankan:
 

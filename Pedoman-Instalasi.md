@@ -1,3 +1,5 @@
+## Pedoman Instalasi
+
 1. Unduh keseluruhan aplikasi ini, ekstrak, dan letakkan di web server.
 2. Hubungi Tim Aplikasi di perwakilan BPKP setempat untuk mendapatkan folder konfigurasi, database, dan username/password default.
 3. Rename folder config-namapemda yang Anda peroleh menjadi folder config (hapus -namapemda)
@@ -10,4 +12,4 @@
 * DB_PORT=3306 // sesuaikan dengan port MySQL Anda. default adalah 3306.
 * DB_DATABASE=namadatabase // sesuaikan dengan nama database Simda Perencanaan Anda.
 * DB_USERNAME=usernamemysql // sesuaikan dengan username MySQL Anda.
-* DB_PASSWORD=passwordmysql // sesuaikan dengan password MySQL Anda.
+* DB_PASSWORD=passwordmysql // sesuaikan dengan password MySQL Anda. 
