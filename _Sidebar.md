@@ -7,3 +7,4 @@ DAFTAR ISI
 4. [[Pedoman Instalasi]]
 5. [[Tahapan Implementasi]]
 6. [[Tahapan Pelatihan]]
+7. [[Tips Optimasi]]
