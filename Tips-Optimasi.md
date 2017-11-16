@@ -26,8 +26,8 @@ _Perhatian_ Instalasi XAMPP telah membundling paket PHP dan MySQL, namun **TIDAK
 ### memperbesar batas ukuran file di php
 
 1. Buka php.ini
-2. Cari baris <code>upload_max_size=</code> dan <code>post_max_size=</code>
-4. Isikan nilai yang sesuai, dalam satuan Megabyte. Contoh akan ditulis <code>upload_max_size=25M</code> dan <code>post_max_size=20M</code>
+2. Cari baris <code>upload_max_filesize=</code> dan <code>post_max_size=</code>
+4. Isikan nilai yang sesuai, dalam satuan Megabyte. Contoh akan ditulis <code>upload_max_filesize=25M</code> dan <code>post_max_size=20M</code>
 5. Restart Apache
 
 ### memperbesar alokasi memori untuk php
