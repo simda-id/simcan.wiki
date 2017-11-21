@@ -10,3 +10,4 @@ DAFTAR ISI
 8. [[Tahapan Implementasi]]
 9. [[Tahapan Pelatihan]]
 10. [[Tips Optimasi]]
+11. [[Mengganti MariaDB dengan MySQL di XAMPP]]
