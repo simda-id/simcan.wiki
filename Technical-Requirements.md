@@ -26,4 +26,4 @@ Untuk mengakses aplikasi dapat menggunakan browser di masing-masing client. Konf
 
 Untuk fase produksi (menjalankan aplikasi untuk keseluruhan OPD) disarankan menggunakan konfigurasi server yang sebenarnya.
 
-Fase produksi __TIDAK__ disarankan menggunakan MSSQL personal edition/express, __TIDAK__ disarankan menggunakan paket instalasi XAMPP/ WAMP/ LAMP dan sejenisnya. Paket-paket tersebut telah dikonfigurasi untuk proses development (pengembangan aplikasi) dan ujicoba, sehingga kurang optimal untuk menlayani transaksi dalam intensitas tinggi.
+Fase produksi __TIDAK__ disarankan menggunakan MSSQL personal edition/express, __TIDAK__ disarankan menggunakan paket instalasi XAMPP/ WAMP/ LAMP dan sejenisnya. Paket-paket tersebut perlu dikonfigurasi lebih lanjut agar dapat optimal untuk melayani transaksi dalam intensitas tinggi.
