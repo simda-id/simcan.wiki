@@ -6,6 +6,7 @@ Kebutuhan teknis untuk menjalankan modul lima tahunan dengan modul tahunan berbe
 
 Untuk menjalankan modul lima tahunan diperlukan:
 - Workstation berbasis Windows untuk menjalankan aplikasi.
+- Mesin Server untuk menjalankan database engine bagi semua client. Aplikasi simda perencanaan menggunakan database terpusat.
 - SQL Server sebagai database engine. Aplikasi didesain dengan basis MSSQL 2000; sehingga issue yang timbul terkait perbedaan versi engine MSSQL yang dijelaskan oleh Microsoft juga berlaku.
 
 Konfigurasi SQL dan akses terhadap aplikasi menjadi tanggung jawab Pemda pengguna.
@@ -14,6 +15,7 @@ Konfigurasi SQL dan akses terhadap aplikasi menjadi tanggung jawab Pemda penggun
 
 Untuk menjalankan modul tahunan diperlukan:
 - Mesin server yang terkoneksi ke internet. Koneksi ini diperlukan untuk mengecek aktivasi aplikasi.
+- Web server yang telah terinstall. Unit test Tim Aplikasi menggunakan [Apache](https://httpd.apache.org/download.cgi).
 - PHP versi 5.6 yang telah terinstall. [Dapatkan PHP di sini](http://php.net/downloads.php).
 - MySQL versi 5.5 yang telah terinstall. [Dapatkan MySQL di sini](http://dev.mysql.com/downloads/)
 - ionCube Loader yang telah terkonfigurasi. [Dapatkan ionCube Loader di sini](https://www.ioncube.com/loaders.php)
